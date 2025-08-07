@@ -1,0 +1,47 @@
+.home-banner {
+  margin-top: 200px;
+  margin-bottom: 20px;
+  width: 100%;
+  img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+}
+
+.home-actions {
+
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  padding: 10px 0;
+  background-color: #f8f2eb;
+
+  button {
+    padding: 15px 30px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .promo-btn {
+    background-color: #f7901e;
+    color: white;
+
+    &:hover {
+      background-color: #dd7b00;
+    }
+  }
+
+  .order-btn {
+    background-color: #f7901e;
+    color: white;
+
+    &:hover {
+      background-color: #dd7b00;
+    }
+  }
+}

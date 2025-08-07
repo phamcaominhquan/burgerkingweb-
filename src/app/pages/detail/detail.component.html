@@ -1,0 +1,36 @@
+  <div class="container">
+    <aside class="sidebar">
+      <ul>
+        <li><a href="#">Dành cho bạn</a></li>
+        <li><a href="#">Daily Deal <img src="https://burgerking.vn/skin/frontend/bk2/default/images/Hot-iconGif.gif" class="icon-hot" /></a></li>
+        <li><a href="#">Món mới</a></li>
+        <li><a href="#">Burger Bò Nướng Whopper</a></li>
+        <li><a href="#">Burger Bò Nướng Whopper (2 miếng)</a></li>
+        <li class="active"><a href="#">Burger Bò</a></li>
+        <li><a href="#">Burger Bò (2 miếng)</a></li>
+        <li><a href="#">Burger Gà</a></li>
+        <li><a href="#">Gà Rán</a></li>
+        <li><a href="#">Món ăn kèm</a></li>
+        <li><a href="#">Thức uống</a></li>
+        <li><a href="#">Cơm Việt</a></li>
+      </ul>
+    </aside>
+
+  <div class="detail-container" *ngIf="product">
+    <div class="detail-image">
+      <img [src]="product.image" [alt]="product.name" />
+    </div>
+    <div class="detail-info">
+      <h1>{{ product.name }}</h1>
+      <p class="description">{{ product.description }}</p>
+      <p class="price">{{ product.price | number }} VND</p>
+      <button class="add-to-cart-btn" (click)="addToCart()">
+        <img src="https://www.freeiconspng.com/thumbs/cart-icon/basket-cart-icon-27.png" alt="Cart" />
+        Thêm vào giỏ hàng
+      </button>
+    </div>
+  </div>
+
+
+
+  </div>

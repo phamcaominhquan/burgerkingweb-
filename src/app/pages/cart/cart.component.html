@@ -1,0 +1,48 @@
+<div class="container">
+  <aside class="sidebar">
+    <ul>
+      <li><a href="#">Dành cho bạn</a></li>
+      <li><a href="#">Daily Deal <img src="https://burgerking.vn/skin/frontend/bk2/default/images/Hot-iconGif.gif" class="icon-hot" /></a></li>
+      <li><a href="#">Món mới</a></li>
+      <li><a href="#">Burger Bò Nướng Whopper</a></li>
+      <li><a href="#">Burger Bò Nướng Whopper (2 miếng)</a></li>
+      <li class="active"><a href="#">Burger Bò</a></li>
+      <li><a href="#">Burger Bò (2 miếng)</a></li>
+      <li><a href="#">Burger Gà</a></li>
+      <li><a href="#">Gà Rán</a></li>
+      <li><a href="#">Món ăn kèm</a></li>
+      <li><a href="#">Thức uống</a></li>
+      <li><a href="#">Cơm Việt</a></li>
+    </ul>
+  </aside>
+
+  <main class="cart-section">
+    <h2 class="cart-title">  Giỏ Hàng Của Bạn</h2>
+
+    <div *ngIf="items.length > 0; else emptyCart">
+      <div class="cart-item" *ngFor="let item of items">
+        <img [src]="item.image" alt="{{ item.name }}">
+        <div class="info">
+          <h3>{{ item.name }}</h3>
+          <p>{{ item.price | number }} VND</p>
+          <div class="quantity-control">
+            <button (click)="decrease(item.id)">−</button>
+            <span>{{ item.quantity }}</span>
+            <button (click)="increase(item.id)">+</button>
+          </div>
+        </div>
+        <div class="subtotal">
+          {{ item.quantity! * item.price! | number }} VND
+        </div>
+      </div>
+
+      <div class="cart-total">
+        <strong>Tổng cộng:</strong> {{ total | number }} VND
+      </div>
+      </div>
+
+    <ng-template #emptyCart>
+      <p class="empty-message">Không có sản phẩm nào trong giỏ hàng.</p>
+    </ng-template>
+  </main>
+</div>
